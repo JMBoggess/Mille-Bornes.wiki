@@ -6,3 +6,4 @@
 - [Card Matrix](Card-Matrix) - listing of all unique game cards
 - [State Space](State-Space) - listing of how game State is represented
 - [Action Space](Action-Space) - listing of all possible game Actions
+- [Rewards](Rewards) - reward points for game play

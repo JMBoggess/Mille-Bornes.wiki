@@ -93,3 +93,24 @@ The Action Matrix can be thought of as a lookup table translating a list index n
 | 73 | 2 (Team 3) | Hazard | Accident |
 | 74 | 2 (Team 3) | Hazard | Speed Limit |
 | 75 | 2 (Team 3) | Hazard | Stop |
+| 76 | 0 (Team 1) | Coup Fourre | Extra Tank |
+| 77 | 0 (Team 1) | Coup Fourre | Puncture-Proof |
+| 78 | 0 (Team 1) | Coup Fourre | Driving Ace |
+| 79 | 0 (Team 1) | Coup Fourre | Right-of-Way |
+| 80 | 0 (Team 1) | Coup Fourre | Do not play |
+| 81 | 1 (Team 2) | Coup Fourre | Extra Tank |
+| 82 | 1 (Team 2) | Coup Fourre | Puncture-Proof |
+| 83 | 1 (Team 2) | Coup Fourre | Driving Ace |
+| 84 | 1 (Team 2) | Coup Fourre | Right-of-Way |
+| 85 | 1 (Team 2) | Coup Fourre | Do not play |
+| 86 | 2 (Team 3) | Coup Fourre | Extra Tank |
+| 87 | 2 (Team 3) | Coup Fourre | Puncture-Proof |
+| 88 | 2 (Team 3) | Coup Fourre | Driving Ace |
+| 89 | 2 (Team 3) | Coup Fourre | Right-of-Way |
+| 90 | 2 (Team 3) | Coup Fourre | Do not play |
+| 91 | 0 (Team 1) | Extension | Yes |
+| 92 | 0 (Team 1) | Extension | No |
+| 93 | 1 (Team 2) | Extension | Yes |
+| 94 | 1 (Team 2) | Extension | No |
+| 95 | 2 (Team 3) | Extension | Yes |
+| 96 | 2 (Team 3) | Extension | No |

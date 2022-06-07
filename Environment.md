@@ -168,7 +168,7 @@ Attribute notes:
 ## `Team.name`
 - Attribute type: str
 
-Name of team (Team 1, Team 2, or Team 3)
+Name of team (includes team number and player names in parentheses)
 
 ## `Team.safety_area`
 - Attribute type: list

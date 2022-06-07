@@ -5,6 +5,8 @@
   - [action_matrix_build](#action_matrix_build) - Return full action matrix relating to the [Action Space](Action-Space)
   - [safety_counter](#safety_counter) - Return the card value of the Safety that counters a specific hazard
   - [action_space](#action_space) - Return all available actions for the given game [State](State-Space)
+- Class: [Card](#card)
+  - Attributes: Card Type, Card Value
 - Class: [Game](#game)
   - Method: [state](#state)
 

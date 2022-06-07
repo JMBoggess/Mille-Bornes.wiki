@@ -103,16 +103,26 @@ Initializes a Deck object with game cards. Cards are randomized (random.shuffle)
   - 106 - full deck for 4 or 6 players
   - 101 - full deck for 2 or 3 players
     - One each Hazard card is removed from play
-        Start of game, after dealing 6 cards:
-            2 players - 89
-            3 players - 83
-            4 players - 82
-            6 players - 70
+  - Start of game, after dealing 6 cards (done in Game.__init__ method):
+    - 2 players - 89
+    - 3 players - 83
+    - 4 players - 82
+    - 6 players - 70
 
 **Attributes**
 card_matrix (list) - Unique cards (see [create_card_matrix](#create_card_matrix))
 
+players_count (int) - number of players; determines number of Hazard cards to include
+
 ## draw
+`draw()`
+
+Return the last Card in the cards attribute (i.e. the "top" card from the draw pile)
+
+**Return**
+- Return type: Card
+
+
 
 # Game
 

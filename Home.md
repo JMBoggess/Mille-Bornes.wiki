@@ -16,7 +16,7 @@ Some of the resources I have found helpful on my journey.
 - Hands-on Machine Learning with Scikit-Learn, Keras & TensorFlow by Aurelien Geron
   - I have the second edition but I see [a third edition on Amazon](https://www.amazon.com/Hands-Machine-Learning-Scikit-Learn-TensorFlow-dp-1098125975/dp/1098125975/ref=dp_ob_title_bk)
 - YouTube - yes, the self-learners go-to source
-  - [Stanford Reinforcement Learning Course with Professor Emma Brunskill] (https://www.youtube.com/watch?v=FgzM3zpZ55o&list=PLoROMvodv4rOSOPzutgyCTapiGlY2Nd8u)
+  - [Stanford Reinforcement Learning Course with Professor Emma Brunskill](https://www.youtube.com/watch?v=FgzM3zpZ55o&list=PLoROMvodv4rOSOPzutgyCTapiGlY2Nd8u)
 - Python Websites
   - [TensorFlow.org](https://www.tensorflow.org/)
   - [Python Docs](https://docs.python.org/3/)

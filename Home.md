@@ -27,4 +27,5 @@ This is the order in which I developed each file along with additional informati
 - [environment.py](Environment) - I started by building the environment to emulate game play
 - [play_game.ipynb](Play-Game) - Notebook for testing and playing with the environment
 - [DQN First Attempt.ipynb](DQN-First-Attempt) - Just trying to get all the code to compile
+- [DQN Second Attempt.ipynb](DQN-Second-Attempt) - Extending the first attempt and learning some new components
 

@@ -27,4 +27,18 @@ From what I understand, one of the difficulties of reinforcement learning is the
 
 # Results
 
-I started out running the training program across 500 episodes (games) at a time. I then increased this to 1,000 games. Even after training for 25,000 games in total, it does not appear that my model is improving. 
+I started out running the training program across 500 episodes (games) at a time. I then increased this to 1,000 games. Even after training for 25,000 games in total, it does not appear that my model is improving. The average number of games won is as follows.
+
+| Policy | % of Games Won |
+| --- | --- |
+| Random | 4% |
+| Programmatic | 87% |
+| DQN | 8% |
+| Ties | 1% |
+
+Programmatic policy refers to a policy I wrote using simple programming conditional logic. For example, if the player can play a Distance point card, they should select from that first. As can be seen, this simple conditional logic easily outperforms a random selection and the DQN.
+
+The DQN did perform better than random. To ensure this wasn't due to the use of epsilon when selecting between a random action (explore) and using the deep network (exploit), I wrote some additional code to play 500 additional games with the DQN player always using the model (exploit). Here as well, the DQN player won 42 (8%) of the 500 games.
+
+# Next Steps
+I realize that I do not know a lot about deep networks. I intentionally started with reinforcement learning knowing it was well beyond my level. I have learned a great deal. I will first take a step back and work through some more foundational machine learning techniques as well as exploring deep learning independent of reinforcement learning. With this project, I may also re-examine how I have modeled the state and the rewards to see if I can find any potential changes that may assist the deep network in learning the game.
